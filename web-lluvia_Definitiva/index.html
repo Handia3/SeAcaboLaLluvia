@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inicio | SeAcaboLaLluvia</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="franja" data-i18n="franja">Cada pieza es única: cuando se va, no hay otra igual</div>
+<div class="util">
+  <div class="util-izq">
+    <button type="button" id="tema-btn" class="tema-btn" aria-label="Cambiar tema claro u oscuro">🌙</button>
+    <select id="lang-sel" class="lang-sel" aria-label="Seleccionar idioma">
+      <option value="es">ES · Español</option>
+      <option value="en">EN · English</option>
+      <option value="eu">EU · Euskara</option>
+    </select>
+  </div>
+  <a href="carrito.html" class="carrito-link">🛒 <span data-i18n="carrito_label">Carrito</span>: <b id="num">0</b> <span data-i18n="productos_label">producto(s)</span>, <b id="total">0</b> €</a>
+</div>
+<div class="logo"><a href="index.html"><img src="img/logo.png" alt="SeAcaboLaLluvia">SeAcaboLaLluvia</a></div>
+<nav><a href="index.html" aria-current="page" data-i18n="nav_inicio">Inicio</a><a href="mochilas.html" data-i18n="nav_mochilas">Mochilas</a><a href="bolsas.html" data-i18n="nav_bolsas">Bolsas</a><a href="fundas.html" data-i18n="nav_fundas">Fundas</a><a href="mascotas.html" data-i18n="nav_mascotas">Mascotas</a><a href="nosotros.html" data-i18n="nav_nosotros">Nosotros</a></nav>
+<img class="portada" src="img/portada.jpg" alt="Solo hay uno: impermeables hechos con paraguas">
+<main>
+<h2 class="sec" data-i18n="sec_todas">Todas las piezas</h2>
+
+<div class="toolbar">
+  <input type="search" id="buscar" placeholder="Buscar pieza (ej. Haize, Bolsa, Capa)..." data-i18n-placeholder="buscar_ph" aria-label="Buscar productos">
+  <select id="ordenar" aria-label="Ordenar productos">
+    <option value="defecto" data-i18n="ord_def">Ordenar: Destacados</option>
+    <option value="asc" data-i18n="ord_asc">Precio: menor a mayor</option>
+    <option value="desc" data-i18n="ord_desc">Precio: mayor a menor</option>
+  </select>
+</div>
+
+<div class="grid" id="libres"></div>
+<p id="sin-resultados" class="centro" data-i18n="sin_res" hidden>No hemos encontrado piezas que coincidan con tu búsqueda.</p>
+</main>
+<footer class="centro"></footer>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

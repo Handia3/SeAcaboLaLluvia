@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carrito | SeAcaboLaLluvia</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="franja" data-i18n="franja">Cada pieza es única: cuando se va, no hay otra igual</div>
+<div class="util">
+  <div class="util-izq">
+    <button type="button" id="tema-btn" class="tema-btn" aria-label="Cambiar tema claro u oscuro">🌙</button>
+    <select id="lang-sel" class="lang-sel" aria-label="Seleccionar idioma">
+      <option value="es">ES · Español</option>
+      <option value="en">EN · English</option>
+      <option value="eu">EU · Euskara</option>
+    </select>
+  </div>
+  <a href="carrito.html" class="carrito-link" aria-current="page">🛒 <span data-i18n="carrito_label">Carrito</span>: <b id="num">0</b> <span data-i18n="productos_label">producto(s)</span>, <b id="total">0</b> €</a>
+</div>
+<div class="logo"><a href="index.html"><img src="img/logo.png" alt="SeAcaboLaLluvia">SeAcaboLaLluvia</a></div>
+<nav><a href="index.html" data-i18n="nav_inicio">Inicio</a><a href="mochilas.html" data-i18n="nav_mochilas">Mochilas</a><a href="bolsas.html" data-i18n="nav_bolsas">Bolsas</a><a href="fundas.html" data-i18n="nav_fundas">Fundas</a><a href="mascotas.html" data-i18n="nav_mascotas">Mascotas</a><a href="nosotros.html" data-i18n="nav_nosotros">Nosotros</a></nav>
+<main>
+<h1 class="sec" data-i18n="car_t">Tu carrito</h1>
+<div id="lista"></div>
+<div id="resumen-wrap" class="resumen" hidden>
+  <div class="resumen-linea"><span data-i18n="car_sub">Subtotal</span><b id="subtotal">0,00 €</b></div>
+  <div class="resumen-linea"><span data-i18n="car_env">Envío estimado</span><b data-i18n="car_gratis">Gratis</b></div>
+  <div class="resumen-linea total-linea"><span data-i18n="car_tot">Total</span><b id="total-resumen">0,00 €</b></div>
+  <button type="button" id="vaciar-btn" class="add btn-sec" data-i18n="car_vac">Vaciar carrito</button>
+</div>
+<form id="pago" hidden>
+  <h2 data-i18n="pago_t">Datos de envío y pago</h2>
+  <label><span data-i18n="pago_nom">Nombre</span> <input required autocomplete="name"></label>
+  <label><span data-i18n="pago_cor">Correo</span> <input type="email" required autocomplete="email"></label>
+  <label><span data-i18n="pago_dir">Dirección</span> <input required autocomplete="street-address"></label>
+  <label><span data-i18n="pago_met">Forma de pago</span>
+    <select>
+      <option data-i18n="pago_tar">Tarjeta</option>
+      <option data-i18n="pago_biz">Bizum</option>
+    </select>
+  </label>
+  <button type="submit" class="add btn-primario" data-i18n="pago_btn">Confirmar pedido</button>
+</form>
+</main>
+<footer class="centro"></footer>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
